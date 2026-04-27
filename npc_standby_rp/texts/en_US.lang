@@ -1,0 +1,8 @@
+entity.npc_standby:xue.name=Xue
+item.spawn_egg.entity.npc_standby:xue.name=Spawn Xue
+entity.npc_standby:miao.name=Miao
+item.spawn_egg.entity.npc_standby:miao.name=Spawn Miao
+entity.npc_standby:rin.name=Rin
+item.spawn_egg.entity.npc_standby:rin.name=Spawn Rin
+entity.npc_standby:river.name=River
+item.spawn_egg.entity.npc_standby:river.name=Spawn River

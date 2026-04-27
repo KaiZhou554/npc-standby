@@ -1,0 +1,16 @@
+{
+  "texture_data": {
+    "xue_spawn_egg": {
+      "textures": ["textures/items/xue_spawn_egg"]
+    },
+    "miao_spawn_egg": {
+      "textures": ["textures/items/miao_spawn_egg"]
+    },
+    "rin_spawn_egg": {
+      "textures": ["textures/items/rin_spawn_egg"]
+    },
+    "river_spawn_egg": {
+      "textures": ["textures/items/river_spawn_egg"]
+    }
+  }
+}

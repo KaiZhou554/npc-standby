@@ -1,0 +1,24 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "npc_standby",
+		"description": "配套材质包，请勿移除。",
+		"uuid": "722da83e-2e21-5798-f85a-b378f4d363ac",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 16, 0]
+	},
+	"metadata": {
+		"authors": ["ZhouKai"],
+		"generated_with": {
+			"blockbench_entity_wizard": ["1.8.3"]
+		}
+	},
+	"modules": [
+		{
+			"description": "npc_standby",
+			"type": "resources",
+			"uuid": "22c0077c-feeb-2521-e9c1-c201664b0fd7",
+			"version": [1, 0, 0]
+		}
+	]
+}

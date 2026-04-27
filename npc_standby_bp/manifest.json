@@ -1,0 +1,30 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "npc_standby",
+		"description": "配套行为包，请勿移除。",
+		"uuid": "65e2f2e1-3b4e-2a75-54c5-a74e6b355c9f",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 16, 0]
+	},
+	"metadata": {
+		"authors": ["ZhouKai"],
+		"generated_with": {
+			"blockbench_entity_wizard": ["1.8.3"]
+		}
+	},
+	"modules": [
+		{
+			"description": "Behavior",
+			"version": [1, 0, 0],
+			"uuid": "14210870-7342-03db-e48e-67c41551ffc8",
+			"type": "data"
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "722da83e-2e21-5798-f85a-b378f4d363ac",
+			"version": [1, 0, 0]
+		}
+	]
+}
